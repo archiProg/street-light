@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lamp.Pages.DemoPage"
+             Title="DemoPage">
+    <StackLayout>
+        <Label Text="Set target device for testing"/>
+        <Label Text="Member"/>
+        <Entry x:Name="memberTxt" Text="0"/>
+        <Label Text="Device"/>
+        <Entry x:Name="deviceTxt" Text="0"/>
+        <Button Text="Save" Clicked="Button_Clicked"/>
+    </StackLayout>
+</ContentPage>

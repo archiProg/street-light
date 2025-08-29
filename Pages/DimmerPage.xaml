@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Lamp.Pages.DimmerPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Lamp control">
+    <StackLayout Padding="16">
+        <Label
+            FontFamily="PoppinsSemiBold"
+            FontSize="16"
+            Text="Lighting" />
+        <StackLayout HorizontalOptions="Fill" Orientation="Horizontal">
+            <Label
+                x:Name="brightLbl"
+                FontSize="64"
+                HorizontalOptions="End"
+                Text="100"
+                VerticalOptions="Center" />
+            <Label
+                FontSize="24"
+                HorizontalOptions="End"
+                Text="%"
+                VerticalOptions="Center" />
+        </StackLayout>
+        <Slider
+            x:Name="slider"
+            DragCompleted="slider_DragCompleted"
+            Maximum="100"
+            Minimum="0"
+            ValueChanged="slider_ValueChanged"
+            Value="100" />
+        <Button
+            x:Name="powerbtn"
+            BackgroundColor="Green"
+            Clicked="powerbtn_Clicked"
+            FontFamily="PoppinsSemiBold"
+            FontSize="16"
+            Text="Power on" />
+    </StackLayout>
+</ContentPage>

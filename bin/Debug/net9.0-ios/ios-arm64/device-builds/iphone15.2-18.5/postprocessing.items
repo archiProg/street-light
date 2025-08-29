@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_PostProcessingItem Include="Lamp.app/Lamp">
+      <IsAppExtension>false</IsAppExtension>
+      <BCSymbolMapName>Lamp.bcsymbolmap</BCSymbolMapName>
+      <NoDSymUtil>false</NoDSymUtil>
+      <dSYMSourcePathExists>false</dSYMSourcePathExists>
+      <NoSymbolStrip>true</NoSymbolStrip>
+      <dSYMInfoPlistRelativePath>Lamp.app.dSYM\Contents\Info.plist</dSYMInfoPlistRelativePath>
+      <SymbolFile>\Users\inno\Library\Caches\Xamarin\mtbs\builds\Lamp\3155fd3d02b92aebd0f83f184429fb58af07c721649f68ea64e41c3cc0a2d69e\obj\Debug\net9.0-ios\ios-arm64\device-builds\iphone15.2-18.5\mtouch-symbols.list</SymbolFile>
+      <DSymName>Lamp.app.dSYM</DSymName>
+      <SourceProjectPath>H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp</SourceProjectPath>
+      <IsXPCService></IsXPCService>
+    </_PostProcessingItem>
+  </ItemGroup>
+</Project>

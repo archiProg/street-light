@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>UIAppFonts</key>
+  <array>
+	<string>fa-brands-400.ttf</string>
+	<string>fa-regular-400.ttf</string>
+	<string>fa-solid-900.ttf</string>
+	<string>fa-v4compatibility.ttf</string>
+	<string>FA6Free-Regular-400.otf</string>
+	<string>FA6Free-Solid-900.otf</string>
+	<string>FA6rands-Regular-400.otf</string>
+	<string>FluentUI.cs</string>
+	<string>MauiInfo.plist</string>
+	<string>OpenSans-Regular.ttf</string>
+	<string>OpenSans-Semibold.ttf</string>
+	<string>Poppins-Bold.ttf</string>
+	<string>Poppins-Light.ttf</string>
+	<string>Poppins-Medium.ttf</string>
+	<string>Poppins-Regular.ttf</string>
+	<string>Poppins-SemiBold.ttf</string>
+  </array>
+
+</dict>
+</plist>

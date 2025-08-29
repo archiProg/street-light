@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lamp.Pages.MainTabbedPage"
+             NavigationPage.HasNavigationBar="True"
+             NavigationPage.IconColor="#303B4A"
+             xmlns:local="clr-namespace:Lamp.Pages"
+             xmlns:localButton="clr-namespace:Lamp.UI"
+             Title="MainTabbedPage">
+    <NavigationPage.TitleView>
+        <Grid ColumnSpacing="8" HorizontalOptions="Fill" VerticalOptions="Center" ColumnDefinitions="*">
+            <!-- Custom title text -->
+            <Label Text="Installer Tools"
+             x:Name="titleLbl"
+               Grid.Column="0"
+               FontSize="18"
+               FontAttributes="Bold"
+               HorizontalOptions="Start"
+               VerticalOptions="Center" />
+        </Grid>
+    </NavigationPage.TitleView>
+    <Grid RowDefinitions="*">
+        <!-- StackLayout to hold and switch between views -->
+        <Grid Grid.Row="0" x:Name="contentContainer" HorizontalOptions="Fill" VerticalOptions="Fill">
+            <!-- Initially show View1 -->
+            <local:MainPage x:Name="view1" />
+            <local:ProfilePage x:Name="view2" IsVisible="False" />
+            <local:ProfilePage x:Name="view3" IsVisible="False" />
+            <local:ProfilePage x:Name="view4" IsVisible="False" />
+            <local:ProfilePage x:Name="view5" IsVisible="False" />
+        </Grid>
+
+        <!-- Tab buttons to switch between pages manually -->
+        <StackLayout Orientation="Horizontal"
+                 HorizontalOptions="FillAndExpand"
+                 VerticalOptions="End"
+                 BackgroundColor="#FFFFFF"
+                 HeightRequest="50"
+                 Padding="0,0,0,0">
+            <StackLayout.Shadow>
+                <Shadow Offset="0,-1" Brush="#949494" Radius="6" Opacity=".18"/>
+            </StackLayout.Shadow>
+            <Grid x:Name="menuContainer" ColumnSpacing="2" HorizontalOptions="FillAndExpand">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!--<Grid Grid.Column="0" HeightRequest="50" VerticalOptions="End">
+                <ImageButton />
+                <StackLayout Spacing="0" Margin="0,8,0,0" InputTransparent="True">
+                    <Image Source="home_64" Aspect="AspectFit" WidthRequest="24" HeightRequest="24" HorizontalOptions="Center"/>
+                    <Label Text="Home" FontSize="10" FontFamily="PoppinsMedium" TextColor="#0F172A" HorizontalOptions="Center"/>
+                </StackLayout>
+            </Grid>-->
+
+                <localButton:MenuActiveButton x:Name="homeBtn" Title="Home" Icon="home_64_noactive.png" ActiveIcon="home_64.png" Active="True" Grid.Column="0" HeightRequest="50" VerticalOptions="End" Clicked="homeBtn_Clicked" />
+                <localButton:MenuActiveButton x:Name="siteBtn" Title="Site" Grid.Column="1" HeightRequest="50" VerticalOptions="End" Clicked="siteBtn_Clicked" />
+
+                <Grid Grid.Column="2" HeightRequest="50" VerticalOptions="End">
+                    <ImageButton x:Name="scanBtn" CornerRadius="0" Margin="0,-8,0,0" Clicked="scanBtn_Clicked"/>
+                    <Border Padding="0" Margin="0,-8,0,0" 
+                    Stroke="Transparent"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 16"
+                    BackgroundColor="#3B82F6"
+                    WidthRequest="50" HeightRequest="50" 
+                    VerticalOptions="Start" 
+                    Shadow="1 1 6 #3B82F6 0.2"
+                    InputTransparent="True">
+                        <Image Source="scanner" Aspect="AspectFit" WidthRequest="24" HeightRequest="24" HorizontalOptions="Center" VerticalOptions="Center"/>
+                    </Border>
+                </Grid>
+
+                <localButton:MenuActiveButton x:Name="notiBtn" Title="Notify" Grid.Column="3" HeightRequest="50" VerticalOptions="End" Clicked="notiBtn_Clicked" />
+                <localButton:MenuActiveButton x:Name="settingBtn" Title="Profile" Icon="setting_64_noactive.png" ActiveIcon="setting_64.png" Grid.Column="4" HeightRequest="50" VerticalOptions="End" Clicked="settingBtn_Clicked" />
+            </Grid>
+
+        </StackLayout>
+    </Grid>
+</ContentPage>

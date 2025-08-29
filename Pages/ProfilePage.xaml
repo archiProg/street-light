@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             BackgroundColor="#F1F5F9"
+             x:Class="Lamp.Pages.ProfilePage">
+    <StackLayout VerticalOptions="Fill">
+        <Grid>
+            <ScrollView>
+                <StackLayout Orientation="Vertical" Spacing="8">
+                    <Image 
+                    Source="female5_avatar_half"
+                    WidthRequest="180"
+                    Aspect="AspectFit"
+                    HorizontalOptions="Fill"
+                    VerticalOptions="Fill" />
+                    <Label Text="Personal Profile" FontSize="18" HorizontalOptions="Center" />
+                    <StackLayout x:Name="mainContainer" >
+
+                    </StackLayout>
+                    <Button Text="Setting" x:Name="settingPageBtn" Margin="16,0" Clicked="settingPageBtn_Clicked"/>
+                    <Button Text="Clear preference" Margin="16,0" Clicked="Button_Clicked"/>
+                    <Button Text="Test" Margin="16,0" Clicked="Button_Clicked_1"/>
+                    <Button Text="Demo" Margin="16,0" Clicked="Button_Clicked_2"/>
+                </StackLayout>
+            </ScrollView>
+        </Grid>
+    </StackLayout>
+</ContentView>

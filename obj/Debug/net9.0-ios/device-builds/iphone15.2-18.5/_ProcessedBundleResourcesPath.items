@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <BundleResource Include="Platforms\iOS\Resources\PrivacyInfo.xcprivacy" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\sp\splash_D08B1ADCF772216AA146BC650A21B10A0CE2016955CF495AE649ABEEF564FAE0.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\sp\splash_D08B1ADCF772216AA146BC650A21B10A0CE2016955CF495AE649ABEEF564FAE0@2x.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\sp\splash_D08B1ADCF772216AA146BC650A21B10A0CE2016955CF495AE649ABEEF564FAE0@3x.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\dotnet_bot.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\dotnet_bot@2x.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\dotnet_bot@3x.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\appointment_64.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\calendarview_64.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\female2_avatar.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\female3_avatar.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\female4_avatar.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\female5_avatar.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\female5_avatar_half.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\female_avatar.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\fix_64.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\google_64.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\gridview_64.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\home_64.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\home_64_noactive.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\install_64.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\listview_64.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\maintenance_64.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\scanner.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\setting_64.png" />
+    <BundleResource Include="H:\Work\The Project\Solar cell\Application\Mobile\Lamp\Lamp\obj\Debug\net9.0-ios\resizetizer\r\Resources\setting_64_noactive.png" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\fa-brands-400.ttf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\fa-regular-400.ttf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\fa-solid-900.ttf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\fa-v4compatibility.ttf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\FA6Free-Regular-400.otf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\FA6Free-Solid-900.otf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\FA6rands-Regular-400.otf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\FluentUI.cs" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\MauiInfo.plist" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\OpenSans-Regular.ttf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\OpenSans-Semibold.ttf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\Poppins-Bold.ttf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\Poppins-Light.ttf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\Poppins-Medium.ttf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\Poppins-Regular.ttf" />
+    <BundleResource Include="obj\Debug\net9.0-ios\resizetizer\f\Poppins-SemiBold.ttf" />
+  </ItemGroup>
+</Project>

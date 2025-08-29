@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lamp.Pages.MaintenancePage"
+             NavigationPage.HasNavigationBar="False"
+             xmlns:controls="clr-namespace:Lamp.Controls"
+             BackgroundColor="#FFD66C"
+             Title="MaintenancePage">
+    <StackLayout
+        Spacing="8"
+        VerticalOptions="CenterAndExpand" 
+        HorizontalOptions="CenterAndExpand">
+        <Image Source="splash.png" Aspect="AspectFit" WidthRequest="72" HeightRequest="72"/>
+        <Label 
+            Text="Under construction. Sorry! &#x0a;Please come back later."
+            HorizontalTextAlignment="Center"
+            FontSize="24"
+            Style="{StaticResource LabelPoppinsMedium}" />
+    </StackLayout>
+</ContentPage>
