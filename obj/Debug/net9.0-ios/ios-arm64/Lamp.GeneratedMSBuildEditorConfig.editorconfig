@@ -60,6 +60,12 @@ build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.MaintenancePage
 build_metadata.AdditionalFiles.TargetPath = Pages\MaintenancePage.xaml
 build_metadata.AdditionalFiles.RelativePath = Pages\MaintenancePage.xaml
 
+[D:/Work/Lamp/Lamp/Pages/ManageDevicePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.ManageDevicePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\ManageDevicePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\ManageDevicePage.xaml
+
 [D:/Work/Lamp/Lamp/Pages/ProfilePage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.ProfilePage.xaml

@@ -1,0 +1,181 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = true
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net9.0-android
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Lamp
+build_property.ProjectDir = D:\Work\Lamp\Lamp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = false
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/Work/Lamp/Lamp/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[D:/Work/Lamp/Lamp/Pages/DemoPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.DemoPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\DemoPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\DemoPage.xaml
+
+[D:/Work/Lamp/Lamp/Pages/DimmerPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.DimmerPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\DimmerPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\DimmerPage.xaml
+
+[D:/Work/Lamp/Lamp/Pages/LoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.LoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\LoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\LoginPage.xaml
+
+[D:/Work/Lamp/Lamp/Pages/MainPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.MainPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\MainPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\MainPage.xaml
+
+[D:/Work/Lamp/Lamp/Pages/MainTabbedPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.MainTabbedPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\MainTabbedPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\MainTabbedPage.xaml
+
+[D:/Work/Lamp/Lamp/Pages/MaintenancePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.MaintenancePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\MaintenancePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\MaintenancePage.xaml
+
+[D:/Work/Lamp/Lamp/Pages/ManageDevicePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.ManageDevicePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\ManageDevicePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\ManageDevicePage.xaml
+
+[D:/Work/Lamp/Lamp/Pages/ProfilePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.ProfilePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\ProfilePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\ProfilePage.xaml
+
+[D:/Work/Lamp/Lamp/Pages/StartUpPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Pages.StartUpPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\StartUpPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\StartUpPage.xaml
+
+[D:/Work/Lamp/Lamp/Popups/DimmerPopup.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Popups.DimmerPopup.xaml
+build_metadata.AdditionalFiles.TargetPath = Popups\DimmerPopup.xaml
+build_metadata.AdditionalFiles.RelativePath = Popups\DimmerPopup.xaml
+
+[D:/Work/Lamp/Lamp/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[D:/Work/Lamp/Lamp/Resources/Styles/FontCodes.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Resources.Styles.FontCodes.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\FontCodes.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\FontCodes.xaml
+
+[D:/Work/Lamp/Lamp/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[D:/Work/Lamp/Lamp/TabbedPageKits/BaseTabbedPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.TabbedPageKits.BaseTabbedPage.xaml
+build_metadata.AdditionalFiles.TargetPath = TabbedPageKits\BaseTabbedPage.xaml
+build_metadata.AdditionalFiles.RelativePath = TabbedPageKits\BaseTabbedPage.xaml
+
+[D:/Work/Lamp/Lamp/TabbedPageKits/DevicePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.TabbedPageKits.DevicePage.xaml
+build_metadata.AdditionalFiles.TargetPath = TabbedPageKits\DevicePage.xaml
+build_metadata.AdditionalFiles.RelativePath = TabbedPageKits\DevicePage.xaml
+
+[D:/Work/Lamp/Lamp/TabbedPageKits/DeviceSitePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.TabbedPageKits.DeviceSitePage.xaml
+build_metadata.AdditionalFiles.TargetPath = TabbedPageKits\DeviceSitePage.xaml
+build_metadata.AdditionalFiles.RelativePath = TabbedPageKits\DeviceSitePage.xaml
+
+[D:/Work/Lamp/Lamp/TabbedPageKits/HomePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.TabbedPageKits.HomePage.xaml
+build_metadata.AdditionalFiles.TargetPath = TabbedPageKits\HomePage.xaml
+build_metadata.AdditionalFiles.RelativePath = TabbedPageKits\HomePage.xaml
+
+[D:/Work/Lamp/Lamp/TabbedPageKits/MapPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.TabbedPageKits.MapPage.xaml
+build_metadata.AdditionalFiles.TargetPath = TabbedPageKits\MapPage.xaml
+build_metadata.AdditionalFiles.RelativePath = TabbedPageKits\MapPage.xaml
+
+[D:/Work/Lamp/Lamp/TabbedPageKits/ReportPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.TabbedPageKits.ReportPage.xaml
+build_metadata.AdditionalFiles.TargetPath = TabbedPageKits\ReportPage.xaml
+build_metadata.AdditionalFiles.RelativePath = TabbedPageKits\ReportPage.xaml
+
+[D:/Work/Lamp/Lamp/TabbedPageKits/SettingPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.TabbedPageKits.SettingPage.xaml
+build_metadata.AdditionalFiles.TargetPath = TabbedPageKits\SettingPage.xaml
+build_metadata.AdditionalFiles.RelativePath = TabbedPageKits\SettingPage.xaml
+
+[D:/Work/Lamp/Lamp/UI/DeviceItems.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.UI.DeviceItems.xaml
+build_metadata.AdditionalFiles.TargetPath = UI\DeviceItems.xaml
+build_metadata.AdditionalFiles.RelativePath = UI\DeviceItems.xaml
+
+[D:/Work/Lamp/Lamp/UI/LightButton.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.UI.LightButton.xaml
+build_metadata.AdditionalFiles.TargetPath = UI\LightButton.xaml
+build_metadata.AdditionalFiles.RelativePath = UI\LightButton.xaml
+
+[D:/Work/Lamp/Lamp/UI/MenuActiveButton.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.UI.MenuActiveButton.xaml
+build_metadata.AdditionalFiles.TargetPath = UI\MenuActiveButton.xaml
+build_metadata.AdditionalFiles.RelativePath = UI\MenuActiveButton.xaml
+
+[D:/Work/Lamp/Lamp/UI/MenuItem.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.UI.MenuItem.xaml
+build_metadata.AdditionalFiles.TargetPath = UI\MenuItem.xaml
+build_metadata.AdditionalFiles.RelativePath = UI\MenuItem.xaml
+
+[D:/Work/Lamp/Lamp/UI/SiteItem.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.UI.SiteItem.xaml
+build_metadata.AdditionalFiles.TargetPath = UI\SiteItem.xaml
+build_metadata.AdditionalFiles.RelativePath = UI\SiteItem.xaml
+
+[D:/Work/Lamp/Lamp/UI/SmithSlider.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = Lamp.UI.SmithSlider.xaml
+build_metadata.AdditionalFiles.TargetPath = UI\SmithSlider.xaml
+build_metadata.AdditionalFiles.RelativePath = UI\SmithSlider.xaml

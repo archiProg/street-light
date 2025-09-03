@@ -1,56 +1,116 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="Lamp.Pages.MainPage"
-             BackgroundColor="#EAF0F6"
-             VerticalOptions="Fill"
-             xmlns:local="clr-namespace:Lamp"
-             xmlns:ui="clr-namespace:Lamp.UI"
-             xmlns:controls="clr-namespace:Lamp.Controls" >
-    <Grid VerticalOptions="Fill" RowDefinitions="*">
-        <StackLayout Grid.Row="0" x:Name="mainContainer" Orientation="Vertical" Spacing="0" VerticalOptions="Fill">
-            <Border Padding="0" Margin="16,8,16,0" BackgroundColor="#FFFFFF" HeightRequest="56" 
-                Stroke="Transparent" 
-                StrokeThickness="0" 
-                StrokeShape="RoundRectangle 8">
+<ContentView
+    x:Class="Lamp.Pages.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:controls="clr-namespace:Lamp.Controls"
+    xmlns:local="clr-namespace:Lamp"
+    xmlns:ui="clr-namespace:Lamp.UI"
+    BackgroundColor="#EAF0F6"
+    VerticalOptions="Fill">
+    <Grid RowDefinitions="*" VerticalOptions="Fill">
+        <StackLayout
+            x:Name="mainContainer"
+            Grid.Row="0"
+            Orientation="Vertical"
+            Spacing="0"
+            VerticalOptions="Fill">
+            <Border
+                Margin="16,8,16,0"
+                Padding="0"
+                BackgroundColor="#FFFFFF"
+                HeightRequest="56"
+                Stroke="Transparent"
+                StrokeShape="RoundRectangle 8"
+                StrokeThickness="0">
                 <Grid ColumnDefinitions="Auto,*">
                     <StackLayout Margin="16,0,0,0" VerticalOptions="Center">
-                        <Label x:Name="membernameLbl"  Text="Leopold Cohen" FontSize="16" FontFamily="PoppinsMedium"/>
-                        <Label Text="Nice Tech Co., Ltd. (Bangkok, TH)" FontSize="12" FontFamily="PoppinsRegular" TextColor="#7C90A8"/>
+                        <Label
+                            x:Name="membernameLbl"
+                            FontFamily="PoppinsMedium"
+                            FontSize="16"
+                            Text="Leopold Cohen" />
+                        <Label
+                            FontFamily="PoppinsRegular"
+                            FontSize="12"
+                            Text="Nice Tech Co., Ltd. (Bangkok, TH)"
+                            TextColor="#7C90A8" />
                     </StackLayout>
-                    <Border Grid.Column="1"
-                        Stroke="Transparent"
-                        StrokeThickness="0"
-                        Background="Black"
+                    <Border
+                        Grid.Column="1"
                         Margin="0,0,7,0"
-                        WidthRequest="42"
+                        Background="Black"
                         HeightRequest="42"
                         HorizontalOptions="End"
-                        VerticalOptions="Center"
                         Shadow="1 1 6 #B8C3CE 0.5"
-                        StrokeShape="RoundRectangle 4">
+                        Stroke="Transparent"
+                        StrokeShape="RoundRectangle 4"
+                        StrokeThickness="0"
+                        VerticalOptions="Center"
+                        WidthRequest="42">
 
-                        <Image Source="female5_avatar"
-                           Aspect="AspectFill"
-                           HorizontalOptions="Fill"
-                           VerticalOptions="Fill"/>
+                        <Image
+                            Aspect="AspectFill"
+                            HorizontalOptions="Fill"
+                            Source="female5_avatar"
+                            VerticalOptions="Fill" />
                     </Border>
                 </Grid>
             </Border>
-            <Border Padding="8,0,8,0" Margin="16,8,16,0" BackgroundColor="#AAFFD66C" HeightRequest="24" Stroke="Transparent" StrokeThickness="0" StrokeShape="RoundRectangle 8">
-                <StackLayout Spacing="4" Orientation="Horizontal" HorizontalOptions="Fill" VerticalOptions="Center">
-                    <Label Text="Important!" FontSize="14" FontFamily="PoppinsBold"/>
-                    <Label Text="Server update on 01.00AM - 25-03-2025. Please backup your project." MaxLines="1" FontSize="14" FontFamily="PoppinsRegular" LineBreakMode="TailTruncation" HorizontalOptions="FillAndExpand"/>
+            <Border
+                Margin="16,8,16,0"
+                Padding="8,0,8,0"
+                BackgroundColor="#AAFFD66C"
+                HeightRequest="24"
+                Stroke="Transparent"
+                StrokeShape="RoundRectangle 8"
+                StrokeThickness="0">
+                <StackLayout
+                    HorizontalOptions="Fill"
+                    Orientation="Horizontal"
+                    Spacing="4"
+                    VerticalOptions="Center">
+                    <Label
+                        FontFamily="PoppinsBold"
+                        FontSize="14"
+                        Text="Important!" />
+                    <Label
+                        FontFamily="PoppinsRegular"
+                        FontSize="14"
+                        HorizontalOptions="FillAndExpand"
+                        LineBreakMode="TailTruncation"
+                        MaxLines="1"
+                        Text="Server update on 01.00AM - 25-03-2025. Please backup your project." />
                 </StackLayout>
             </Border>
-            <!--Job-->
-            <Grid ColumnDefinitions="Auto,*" Margin="16,16,16,0">
-                <Label Text="Devices" FontSize="16" FontFamily="PoppinsSemiBold" VerticalOptions="Center"/>
-                <ImageButton x:Name="viewbtn" Grid.Column="1" Source="listview_64" Aspect="AspectFit" Padding="16" WidthRequest="48" HeightRequest="48" HorizontalOptions="End" VerticalOptions="Center" Clicked="viewbtn_Clicked"/>
+            <!--  Job  -->
+            <Grid Margin="16,16,16,0" ColumnDefinitions="Auto,*">
+                <Label
+                    FontFamily="PoppinsSemiBold"
+                    FontSize="16"
+                    Text="Devices"
+                    VerticalOptions="Center" />
+                <ImageButton
+                    x:Name="viewbtn"
+                    Grid.Column="1"
+                    Padding="16"
+                    Aspect="AspectFit"
+                    Clicked="viewbtn_Clicked"
+                    HeightRequest="48"
+                    HorizontalOptions="End"
+                    Source="listview_64"
+                    VerticalOptions="Center"
+                    WidthRequest="48" />
             </Grid>
-            <!-- ====== Devices ====== -->
+            <!--  ====== Devices ======  -->
             <ScrollView x:Name="taskScrollView" VerticalScrollBarVisibility="Always">
-                <StackLayout x:Name="deviceLayout" IsEnabled="False" Spacing="8" Margin="16,4,16,32" HorizontalOptions="Fill" VerticalOptions="Fill">
+                <StackLayout
+                    x:Name="deviceLayout"
+                    Margin="16,4,16,32"
+                    HorizontalOptions="Fill"
+                    IsEnabled="False"
+                    Spacing="8"
+                    VerticalOptions="Fill">
                     <ui:LightButton x:Name="targetLight" Clicked="targetLight_Clicked" />
                 </StackLayout>
             </ScrollView>

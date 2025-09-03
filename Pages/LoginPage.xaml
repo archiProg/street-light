@@ -137,7 +137,15 @@
                             BorderWidth="0.5"
                             Clicked="googleAccountBtn_Clicked"
                             CornerRadius="2"
-                            HeightRequest="56" />
+                            HeightRequest="56">
+                            <Button.Shadow>
+                                <Shadow
+                                    Brush="Black"
+                                    Opacity="0.5"
+                                    Radius="6"
+                                    Offset="0,-4" />
+                            </Button.Shadow>
+                        </Button>
                         <StackLayout
                             HorizontalOptions="Center"
                             InputTransparent="True"

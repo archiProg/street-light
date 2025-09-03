@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lamp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+f5061d5d40647d24ea974b88618085da39c71a38")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lamp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lamp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

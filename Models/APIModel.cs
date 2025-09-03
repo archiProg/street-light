@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -74,7 +75,7 @@ namespace Lamp.Models
         public double last_value { get; set; }
     }
 
-    public class DeviceNode
+    public class DeviceNode : INotifyPropertyChanged
     {
         public int site_id { get; set; }
         public int contract_id { get; set; }
@@ -92,7 +93,123 @@ namespace Lamp.Models
         public int? group_id { get; set; }
         public string group_name { get; set; }
         public string description { get; set; }
+
+        private bool _isSelected;
+        public bool IsSelected
+        {
+            get => _isSelected;
+            set
+            {
+                if (_isSelected != value)
+                {
+                    _isSelected = value;
+                    OnPropertyChanged(nameof(IsSelected));
+                }
+            }
+        }
+
+        public double StatusValue
+        {
+            get => controls?.FirstOrDefault(c => c.label == "status")?.last_value ?? 0;
+            set
+            {
+                var ctrl = controls?.FirstOrDefault(c => c.label == "status");
+                if (ctrl != null)
+                {
+                    ctrl.last_value = value;
+                    OnPropertyChanged(nameof(StatusValue));
+                }
+            }
+        }
+
+
+        public string DimmerValue
+        {
+            get => controls?.FirstOrDefault(c => c.label == "dimmer" || c.label == "Dimmer")?.last_value.ToString() + "%" ?? "0%";
+            set
+            {
+                var ctrl = controls?.FirstOrDefault(c => c.label == "dimmer" || c.label == "Dimmer");
+                if (ctrl != null)
+                {
+                    if (double.TryParse(value.Replace("%", ""), out double parsedValue))
+                    {
+                        ctrl.last_value = parsedValue;
+                        OnPropertyChanged(nameof(DimmerValue));
+                    }
+                }
+            }
+        }
+
+        public string BattValue
+        {
+            get
+            {
+                var val = controls?.FirstOrDefault(c => c.label == "batt" || c.label == "Batt")?.last_value;
+                return val.HasValue ? (val.Value ).ToString() + "%" : "0%";
+            }
+            set
+            {
+                var ctrl = controls?.FirstOrDefault(c => c.label == "batt" || c.label == "Batt");
+                if (ctrl != null)
+                {
+                    if (double.TryParse(value.Replace("%", ""), out double parsedValue))
+                    {
+                        ctrl.last_value = parsedValue;
+                        OnPropertyChanged(nameof(BattValue));
+                    }
+                }
+            }
+        }
+
+        public string BattVolt
+        {
+            get
+            {
+                var val = controls?.FirstOrDefault(c => c.label == "batt_volt/mv")?.last_value;
+                return val.HasValue ? (val.Value/1000.0).ToString("F2") + "V" : "0V";
+            }
+            set
+            {
+                var ctrl = controls?.FirstOrDefault(c => c.label == "batt_volt/mv");
+                if (ctrl != null)
+                {
+                    if (double.TryParse(value.Replace("0V", ""), out double parsedValue))
+                    {
+                        ctrl.last_value = parsedValue;
+                        OnPropertyChanged(nameof(BattVolt));
+                    }
+                }
+            }
+        }
+
+        public string Capacity
+        {
+            get
+            {
+                var val = controls?.FirstOrDefault(c => c.label == "capacity")?.last_value;
+                return val.HasValue ? (val.Value / 1000.0).ToString("F2") + "Ah" : "0Ah";
+            }
+            set
+            {
+                var ctrl = controls?.FirstOrDefault(c => c.label == "capacity");
+                if (ctrl != null)
+                {
+                    if (double.TryParse(value.Replace("Ah", ""), out double parsedValue))
+                    {
+                        ctrl.last_value = parsedValue;
+                        OnPropertyChanged(nameof(BattValue));
+                    }
+                }
+            }
+        }
+
+
+ 
         public List<Control> controls { get; set; }
         public List<Config> config { get; set; }
+
+        public event PropertyChangedEventHandler PropertyChanged;
+        protected void OnPropertyChanged(string name)
+            => PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(name));
     }
 }
